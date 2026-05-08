@@ -135,7 +135,8 @@
 
 @media (max-width: 768px) {
     .hero {
-        height: 35vh !important;
+        height: 300px;
+        background-position: center center;
     }
 
     .top-bar {
